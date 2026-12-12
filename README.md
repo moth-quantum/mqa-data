@@ -33,11 +33,9 @@ uv sync
 
 ## Publications
 
-**Update ArXiv link underneath!**
-
  __QPU-scale randomized benchmarking via Bell-pair injection__<br />
 Pettugani, H†, Aguado-Yáñez M†, Park A†, Bultrini D, Wootton James R. <br />
-2026 ArXiv Preprint. DOI: https://doi.org/10.48550/arXiv.2606.20123
+2026 ArXiv Preprint. [arXiv:2606.20123](https://arxiv.org/abs/2606.20123). DOI: https://doi.org/10.48550/arXiv.2606.20123
 
 ## Authors
 
